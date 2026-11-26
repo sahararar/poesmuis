@@ -12,35 +12,68 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
             flex-direction: column;
             text-align: center;
         }
+
         h1 {
             font-size: 3rem;
             color: black;
         }
+
         p {
             font-size: 1.2rem;
             color: black;
         }
+
         .thx-afbeelding {
             margin-top: 20px;
             max-width: 10%;
             height: auto;
         }
+
         .kat-afbeelding {
             margin-top: 20px;
             max-width: 40%;
             height: auto;
         }
+
+        .knop-link {
+            display: inline-block;
+            margin-top: 20px;
+            width: 30%;
+        }
+
+        .knop-afbeelding {
+            display: block;
+            width: 100%;
+            height: auto;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .knop-afbeelding:hover {
+            opacity: 0.8;
+        }
     </style>
 </head>
 <body>
+
     <h1>thx voor de moeite</h1>
+
     <p>je bent succesvol ingelogd op de sahar club site</p>
+
     <img src="thx.png" alt="hi" class="thx-afbeelding">
+
     <img src="katgoogl.png" alt="kat" class="kat-afbeelding">
+
+    <a href="https://poesmuis.com/dirk.html" class="knop-link">
+        <img src="knop.png" alt="Klik hier" class="knop-afbeelding">
+    </a>
+
 </body>
 </html>
